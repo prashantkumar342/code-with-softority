@@ -9,7 +9,6 @@ dist/
 release.zip
 
 # Environment variables
-.env
 .env*.local
 !.env.example
 
@@ -37,7 +36,6 @@ yarn-error.log*
 Thumbs.db
 
 # IDE Files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -45,3 +43,4 @@ Thumbs.db
 # Temporary / Cache
 .cache/
 .tsbuildinfo
+config.bat
